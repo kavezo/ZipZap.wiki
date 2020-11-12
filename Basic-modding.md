@@ -12,7 +12,7 @@ Most of these files are in the [JSON format](https://www.json.org/json-en.html) 
 
 ### Giving yourself lots of (thing)
 
-Edit `data/user/userItemList.json`, this file contains your inventory of various types of items (stones, CC, tickets, etc.) For each of the things below, you will find a keyword. Do a search for that keyword, and you should 
+Edit `data/user/userItemList.json`, this file contains your inventory of various types of items (stones, CC, tickets, etc.) For each of the things below, you will find a keyword. Do a search for that keyword, and you should see a block that looks like this:
 ```json
   {
     "userId": "462a929a-a07a-11e9-9dcc-02ad385f3baa",
