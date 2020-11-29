@@ -1,5 +1,5 @@
 Instead of serving all requests directly with the Python server, a nginx reverse proxy is used to route some assets to the cloud, and others to the API. The nginx configuration can be found in the windows/nginx_windows/nginx/conf, but despite the filepath, can be used for nginx on other systems.
 
-The nginx.conf file in this directory is key. It routes all /magica/api/ and /search/ calls to the Gevent WSGI+Flask server that runs when you run gevent_server.py or startServer.bat, and all other /magica/ calls to either a local /nginx/assets/magica/ folder with any files you want to serve, or the cloud when the files don't exist.
+The nginx.conf file in this directory is key. It routes all /magica/api/ and /search/ calls to the Gevent WSGI+Flask server that runs when you run gevent_server.py or startServer.bat, and all other /magica/ calls to either a local ../assets/magica/ folder with any files you want to serve, or the cloud when the files don't exist.
 
 Furthermore, a separately managed local cache is created for assets named according to the pattern `asset_.+\.json\.gz`. These are basically filelists that tell the app what to download, and should be updated and kept at a particular rate that the rest of the proxy server doesn't really care about.
