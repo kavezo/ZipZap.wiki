@@ -96,8 +96,8 @@ These objects store the information about how the user has edited the card (e.g.
 Keys in userCard:
 |Key|Information|Example value from Iroha|
 |---|---|---|
-|id|A UUID that represents the card|yeahthis-defi-nite-lyis-validuuidlol|
-|userId|The user's ID|thisalso-defi-nite-lyis-validuuidlol|
+|id|A UUID that represents the card|(UUID)|
+|userId|The user's ID|(UUID)|
 |cardId|The card's ID|10011|
 |displayCardId|The art that the user has set to display for this card|10011|
 |revision|How many extra slots the card has|0|
@@ -147,10 +147,10 @@ Like userCards, userCharas wrap the information of a chara and add some addition
 Keys:
 |Key|Information|Example value from Iroha|
 |---|---|---|
-|userId|The user's ID|lookthis-defi-nite-lyis-validuuidlol|
+|userId|The user's ID|(UUID)|
 |charaId|The chara's ID|1001|
 |bondsTotalPt|Total episode points (e.g. max is 64000)|1740|
-|userCardId|The ID of the userCard representing the chara that is currently in use (e.g. the highest rarity, when the card has been awoken)|lookthis-defi-nite-lyis-validuuidlol|
+|userCardId|The ID of the userCard representing the chara that is currently in use (e.g. the highest rarity, when the card has been awoken)|(UUID)|
 |lbItemNum|Number of destiny gems|1|
 |visualizable|Not sure|true|
 |commandVisualType|CHARA (probably used internally by app)|CHARA|
