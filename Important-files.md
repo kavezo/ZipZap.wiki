@@ -1,3 +1,0 @@
-# Important Files
-
-### `data/user/
