@@ -8,6 +8,6 @@ Welcome to the awesome ZipZap documentation hub, your info source for all your m
 Mind your step and be sure and wear your hard hat, things are still very much under construction around here.
 
 * [[nginx Configuration]]
-* [[Important Files]]
+* [[Types of objects]]
 * [[Basic modding]]
 * [[Advanced modding]]
