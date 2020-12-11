@@ -224,3 +224,40 @@ Keys:
 
 ### questBattles
 These represent actual quests.
+
+Keys:
+|Key|Information|Example value from chapter 2, section 4, battle 4|
+|---|---|---|
+|questBattleId|The ID of the questBattle -- just the section ID with the index of the battle|1012044|
+|sectionID|The section ID|101204|
+|sectionIndex|The index of the battle within the section|4|
+|questBattleType|HARD for challenge quests, NORMAL otherwise|NORMAL|
+|bossFlag|I...think this represents whether the first thing you see is a boss|false|
+|npcHelpId|The NPC support IDs (could be empty)|"102,104"|
+|npcHelpNameHidden|Whether the name of all NPCs is replaced by ???|false|
+|npcHelpNameQuestHidden|No idea, my guess is, whether the NPC's name is replaced by ??? in the quest|false|
+|npcHelpDisplayHidden|Whether the portrait of all NPCs is replaced by a generic|false|
+|npcHelpSupportHidden|Not sure...|false|
+|startStory|the scenario ID to play at the beginning of the quest|101204-5|
+|endStory|the scenario ID to play at the end of the quest|101204-7|
+|questStory|the scenario ID to play between waves|101204-6|
+|storyWaveIndex|the wave before which to play the questStory|1|
+|placeId|the ID of the background|"11094"|
+|bgm|the name of the bgm file|bgm01_battle01|
+|bossBgm|the name of the bgm file to play on boss waves|bgm01_battle01|
+|consumeType|The type of AP to spend, not sure what other values it takes but it's different for event quests|NORMAL|
+|exp|how much player exp to get from this battle|36|
+|cardExp|how much exp to give the magical girls fighting|90|
+|baseBondsPt|how many episode points to give, before leader bonuses and such|48|
+|riche|how much CC to drop every time|396|
+|firstClearRewardCodes|Item dropped only on first clear|ITEM_COMPOSE_ITEM_ALL_1|
+|defaultDropItemId|ID of an item that is always dropped|101|
+|defaultDropItem|Item that is always dropped|{dropItemId: 101, rewardCode1: RICHE_300}|
+|dropItemId`x`|ID of an item that can drop|402|
+|dropItem`x`|Item that can drop|{dropItemId: 402, rewardCode1: GIFT_402_1}|
+|mission`x`|There are three of these. Quest mission ID.|NOT_DEAD|
+|missionMaster`x`|Description of mission|Clear without losing any Magical Girls|
+|missionRewardCode|Reward obtained when all three missions are clear|ITEM_PRESENTED_MONEY_3|
+|waveEnemyAttributeIdList|elements of enemies that appear|[WATER, TIMBER]|
+|parameterMap|Not sure|{}|
+|automationPossibleAtFirst|whether you can auto on not clear|false|
