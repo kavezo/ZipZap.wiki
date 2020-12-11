@@ -200,6 +200,8 @@ Keys:
 ### sections
 These describe a collection of battles. In normal tower-like quest chapters (mostly just 2-5, and 10) they represent the menu you get when you click on one of the top-level items after dropping down from the chapter that displays a bunch of quests, but in branch and single raid chapters like 7-9 they usually represent one or two quests per location/branch node.
 
+They are found in data/sectionList.json.
+
 Keys:
 |Key|Information|Example value from chapter 2, section 4|
 |---|---|---|
@@ -223,7 +225,7 @@ Keys:
 |openEnemyList|The enemies this section unlocks in the enemies archive.|[{enemy object},...]|
 
 ### questBattles
-These represent actual quests.
+These represent actual quests. All the possible ones are found in data/questBattleList.json.
 
 Keys:
 |Key|Information|Example value from chapter 2, section 4, battle 4|
