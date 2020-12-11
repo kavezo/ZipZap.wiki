@@ -159,6 +159,30 @@ Keys:
 |createdAt|The time the magical girl was added|2020/09/14 19:12:49|
 |chara|The chara|{full chara object}|
 
+## Items and materials
+
+### gifts
+These are materials dropped from witches and familiars, including books and orbs but not enhancement gems.
+
+Keys:
+|Key|Information|Example value from Forest Book ++|
+|---|---|---|
+|id|The ID of the gift|233|
+|name|The name|Forest Book ++|
+|attributeId|Only for books and orbs.|TIMBER|
+|rank|The rarity of the item|3|
+
+### items
+
+These are pretty much any expendable in the game that are not gifts. Exception: CC. The CC amount is stored in the gameUser.
+
+|Key|Information|Example value from gacha ticket x10|
+|---|---|---|
+|itemCode|The item ID|GACHA10_TICKET|
+|name|The item name|10x Fate Weave Ticket|
+|description|Description of the item|Used to draw a 10x Fate Weave|
+|treasureChestColor|GOLD, SILVER, or BRONZE. Similar to rank for gifts.|GOLD|
+
 ### presents
 These usually describe drops or things you get from missions.
 
@@ -168,8 +192,10 @@ Keys:
 |presentType|GIFT, ITEM, RICHE, GEM, CARD, PIECE, MAXPIECE...I don't think there are others|ITEM|
 |quantity|How much you get|5|
 |[some sort of ID]|This will vary by presentType -- items will have itemId, gifts will have giftId, and so on|itemId: "PRESENTED_MONEY"|
-|[object name]|This will vary by presentType|item: {item object}|
+|[object name]|This will vary by presentType, and is usually missing the name and description.|item: {item object}|
 |displayName|The name to display when you get the thing|Magia Stone|
+
+## Quests
 
 ### sections
 These describe a collection of battles. In normal tower-like quest chapters (mostly just 2-5, and 10) they represent the menu you get when you click on one of the top-level items after dropping down from the chapter that displays a bunch of quests, but in branch and single raid chapters like 7-9 they usually represent one or two quests per location/branch node.
@@ -195,3 +221,6 @@ Keys:
 |clearRewardCode|The code of the item dropped when the section is first cleared (doesn't exist for some sections)|ITEM_PRESENTED_MONEY_5|
 |clearReward|The object dropped when the section is first cleared|{present object}|
 |openEnemyList|The enemies this section unlocks in the enemies archive.|[{enemy object},...]|
+
+### questBattles
+These represent actual quests.
