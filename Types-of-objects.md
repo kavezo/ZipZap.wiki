@@ -158,3 +158,40 @@ Keys:
 |live2dId|ID for which live2d model of the character to show on the homescreen|00|
 |createdAt|The time the magical girl was added|2020/09/14 19:12:49|
 |chara|The chara|{full chara object}|
+
+### presents
+These usually describe drops or things you get from missions.
+
+Keys:
+|Key|Information|Example value|
+|---|---|---|
+|presentType|GIFT, ITEM, RICHE, GEM, CARD, PIECE, MAXPIECE...I don't think there are others|ITEM|
+|quantity|How much you get|5|
+|[some sort of ID]|This will vary by presentType -- items will have itemId, gifts will have giftId, and so on|itemId: "PRESENTED_MONEY"|
+|[object name]|This will vary by presentType|item: {item object}|
+|displayName|The name to display when you get the thing|Magia Stone|
+
+### sections
+These describe a collection of battles. In normal tower-like quest chapters (mostly just 2-5, and 10) they represent the menu you get when you click on one of the top-level items after dropping down from the chapter that displays a bunch of quests, but in branch and single raid chapters like 7-9 they usually represent one or two quests per location/branch node.
+
+Keys:
+|Key|Information|Example value from chapter 2, section 4|
+|---|---|---|
+|sectionId|Section ID|101204|
+|questType|Whether this is a story, character story, challenge, or event quest|MAIN|
+|genericId|The chapter ID (only occurs in main and another story sections)|12|
+|genericIndex|The index of the section within the chapter|4|
+|areaMapId|Not sure|11012|
+|imagePath|The ID of the background to display when opening the section (string)|"21132"|
+|areaDetailName|This...displays somewhere|Shinsei Ward - River Bank|
+|title|Title of the section|In Search of Kaede|
+|charaId|ID for the character that's displayed on the side|1001|
+|charaName|Name of that character|Iroha Tamaki|
+|defaultCardId|Related to that same character, but idk why it's necessary|10011|
+|message|What that character says|Could that rumor have come true? We have to find Kaede right away!|
+|outline|The text that displays as a summary of everything that happened up until then|Iroha made a plan with Momoko to help Rena and Kaede... ...|
+|ap|The amount of AP the quests in this section will spend|6|
+|difficulty|The difficulty of the quests in this section|9|
+|clearRewardCode|The code of the item dropped when the section is first cleared (doesn't exist for some sections)|ITEM_PRESENTED_MONEY_5|
+|clearReward|The object dropped when the section is first cleared|{present object}|
+|openEnemyList|The enemies this section unlocks in the enemies archive.|[{enemy object},...]|
